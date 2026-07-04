@@ -13,3 +13,5 @@ The code of 【MCRe:A Unified Framework for Handling Malicious Traffic With Nois
 &emsp;journal={IEEE Transactions on Information Forensics and Security},   
 &emsp;doi={10.1109/TIFS.2023.3318962}  
 } 
+
+I uset it for reproduce.
